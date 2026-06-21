@@ -150,9 +150,8 @@ See below for organized research + production projects.
 
 ## 🔗 Let's Connect
 
-- **Email**: [your email]
-- **Twitter/X**: [your handle]
-- **LinkedIn**: [your profile]
+- **Email**: aishwaryajacse@gmail.com
+- **LinkedIn**: [https://www.linkedin.com/in/aishwarya-j-a-b2b5a133a/]
 - **Research Interests**: Always open to discussions on healthcare AI, agentic systems, and neuromorphic computing
 
 ---
