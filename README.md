@@ -20,6 +20,20 @@ I sit at the intersection of **AI Research** and **Systems Engineering**, focusi
 
 ---
 
+## 🛠️ Technical Stack
+
+| **Languages** | **AI/ML** | **Frameworks** | **Infrastructure** |
+|---|---|---|---|
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) | ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white) |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | ![Transformers](https://img.shields.io/badge/Transformers-FFD700?style=for-the-badge) | ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
+| ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) | ![Diffusion Models](https://img.shields.io/badge/Diffusion%20Models-4B0082?style=for-the-badge) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
+| ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white) | ![Federated Learning](https://img.shields.io/badge/Federated%20Learning-0066CC?style=for-the-badge) | ![MCP](https://img.shields.io/badge/MCP-FF6B6B?style=for-the-badge) | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) |
+| ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) | ![Time-Series](https://img.shields.io/badge/Time--Series-9966CC?style=for-the-badge) | | |
+
+**Specializations**: Generative AI, Agentic Systems, Healthcare AI, Neuromorphic Computing, Sustainability Intelligence
+
+---
+
 ## 🔬 Research Experience
 
 ### IIT Roorkee – Generative AI for Medical Time-Series
@@ -41,7 +55,7 @@ Electrode selection framework for nanowire networks using information-theoretic 
 
 - **Hardware**: ~1500 nanowires, ~2636 memristive junctions, 16 electrode grid
 - **Result**: 5× hardware reduction (16 → 5 electrodes), performance retained
-- **Validation**: Sequential MNIST, NARMA-10, Mackey-Glass prediction,XOR Delayed
+- **Validation**: Sequential MNIST, NARMA-10, Mackey-Glass prediction, XOR Delayed
 
 📍 **Key Insight**: Efficient systems require understanding information flow, not just raw compute
 
@@ -110,20 +124,6 @@ See below for organized research + production projects.
 ### IEEE Robotics Society
 - Technical workshops and mentorship
 - Project guidance and community building
-
----
-
-## 🛠️ Technical Stack
-
-**Languages**: Python, JavaScript/TypeScript, C, SQL
-
-**AI/ML**: PyTorch, Transformers, Diffusion Models, Federated Learning, Time-Series Modeling, Computer Vision
-
-**Frameworks**: FastAPI, React, Node.js
-
-**Infrastructure**: AWS, Docker, Git, Linux
-
-**Research Areas**: Generative AI, Agentic Systems, Healthcare AI, Neuromorphic Computing, Sustainability Intelligence
 
 ---
 
