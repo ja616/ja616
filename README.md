@@ -32,8 +32,6 @@ Building age-conditioned diffusion models (SSSD-ECG) for ECG signal generation t
 - **Impact**: 15–20% improvement in classifier robustness
 - **Key Learning**: Domain-aware evaluation matters more than loss functions
 
-📍 **Status**: Published research; moving to production datasets
-
 ---
 
 ### IIT Roorkee – Neuromorphic Computing
@@ -42,8 +40,8 @@ Building age-conditioned diffusion models (SSSD-ECG) for ECG signal generation t
 Electrode selection framework for nanowire networks using information-theoretic measures (mutual information, transfer entropy, graph centrality).
 
 - **Hardware**: ~1500 nanowires, ~2636 memristive junctions, 16 electrode grid
-- **Result**: 5× hardware reduction (16 → 3 electrodes), ~99.7% performance retained
-- **Validation**: Sequential MNIST, NARMA-10, Mackey-Glass prediction
+- **Result**: 5× hardware reduction (16 → 5 electrodes), performance retained
+- **Validation**: Sequential MNIST, NARMA-10, Mackey-Glass prediction,XOR Delayed
 
 📍 **Key Insight**: Efficient systems require understanding information flow, not just raw compute
 
@@ -71,8 +69,6 @@ Currently building multi-agent orchestration for financial workflows:
 - Agent types: Research, Market Data, Financial Analysis, Reporting, Execution
 - Tech stack: FastAPI, MCP integrations, AWS infrastructure, tool calling
 - Vision: Production-grade financial intelligence platform with real workflow execution
-
-📍 **Status**: Active development
 
 ---
 
